@@ -8,7 +8,6 @@
 
 [최신 릴리스](https://github.com/kimjae134679/PhoneLoL_02/releases/latest) · [Android APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.23.4/PhoneLOL-0.23.4.apk)
 
-- 혼자 플레이 `help` 목록, `everything` 일괄 켜기·끄기, `godgod` 경험치 누적 지급.
 - 블리츠크랭크 방향·짧은 쿨타임 재사용·자동 번개 쿨감 수정.
 - 이즈리얼 궁의 짧은 쿨타임 연속 사용 개선.
 - 접속자 목록은 사용자 결정으로 이번 배포에서 제외했습니다.
