@@ -1,15 +1,26 @@
-# PhoneLOL / 멀티의 신
+# 멀티의 신
 
-비공식 추억 체험용 앱의 배포 저장소입니다.
+멀티의 신의 앱 다운로드와 업데이트 안내, 이용자 의견을 위한 공개 배포 페이지입니다.
 
-## 0.23.4 / build 254
+## 앱 다운로드
 
-2026-10-05 사용자가 최신 버전의 전체 정상 작동과 작업 완료를 확인했습니다.
+- **[정식 버전 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/latest)** — 릴리스의 `.apk` 파일을 선택하세요.
+- [전체 업데이트 및 시험판 보기](https://github.com/kimjae134679/PhoneLoL_02/releases) — 시험판은 실제 휴대폰 및 온라인 대전 검증이 끝나지 않았을 수 있습니다.
+- [iPhone 설치 준비 안내](Docs/IOS_MAC_BUILD_GUIDE.md) — 이전 버전용 Xcode 프로젝트 안내이며, 설치용 IPA는 아닙니다.
 
-[최신 릴리스](https://github.com/kimjae134679/PhoneLoL_02/releases/latest) · [Android APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.23.4/PhoneLOL-0.23.4.apk)
+Android는 기존 앱을 삭제하기 전에 필요한 데이터를 백업하세요. 함께 플레이할 때에는 호환되는 버전을 사용하고 릴리스 안내를 확인하세요.
 
-- 블리츠크랭크 방향·짧은 쿨타임 재사용·자동 번개 쿨감 수정.
-- 이즈리얼 궁의 짧은 쿨타임 연속 사용 개선.
-- 접속자 목록은 사용자 결정으로 이번 배포에서 제외했습니다.
+## 의견 및 버그 제보
 
-[iOS Xcode ZIP](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.23.4/PhoneLOL-0.23.4-iOS-Xcode.zip) · [Mac 설치 안내](Docs/IOS_MAC_BUILD_GUIDE.md). Xcode 준비물은 서명된 IPA가 아닙니다.
+- [자유게시판](https://github.com/kimjae134679/PhoneLoL_02/discussions): 질문, 개선 건의, 자유로운 의견 및 이미지 공유.
+- [버그 제보](https://github.com/kimjae134679/PhoneLoL_02/issues/new/choose): 오류 상황, 앱 버전, 기기 정보 및 스크린샷 첨부.
+
+GitHub에 로그인하면 게시글과 댓글을 작성할 수 있습니다. 이미지에 계정 정보, 개인 채팅, 개인정보 등이 포함되어 있다면 가리고 올려 주세요.
+
+## 안전한 다운로드
+
+- 이 저장소의 릴리스에서 배포된 파일을 사용하세요. 출처가 불분명한 APK나 변조된 파일은 설치하지 마세요.
+- 릴리스에 표시되는 SHA-256은 파일 무결성을 확인하는 공개 검증값입니다. 비밀번호나 인증키가 아닙니다.
+- 계정 탈취, 인증 우회 등 보안 문제는 공개 게시판에 재현 방법이나 비밀정보를 게시하지 말고 운영자에게 비공개로 전달해 주세요.
+
+비공식 추억 체험용 앱입니다. 관련 권리는 각 권리자에게 있습니다.
