@@ -1,43 +1,29 @@
-# PhoneLOL: Mac에서 iPhone 설치·IPA 준비
+# iPhone 설치 준비 안내 (Mac 필요)
 
-**0.23.3/build253 Xcode ZIP 내보내기·CRC·크기/digest·실행 권한 확인 완료.** [v0.23.3 릴리스](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.23.3)에서 `PhoneLOL-0.23.3-iOS-Xcode.zip`을 내려받으세요.
+이전 버전에서 제공된 Xcode 프로젝트를 이용해 본인의 iPhone에서 실행하는 방법입니다. **서명된 설치용 IPA가 아니며, 실제 iPhone 설치와 최신 Android 버전과의 호환성은 확인되지 않았습니다.**
 
-서명된 IPA가 아닙니다. **Mac 실제 링크·서명·IPA 생성·iPhone 설치는 미검증입니다.**
+## 준비하기
 
-ZIP 346656469바이트/SHA256 `9970cf30bebb54e2c3a59e8058d320d591a76303b2ff454fd869b82ddb237d97`; 파일3007/텍스트2288/Unix0755도구17개. 실제 export Succeeded/Errors0/Warnings762.
+1. [릴리스 목록](https://github.com/kimjae134679/PhoneLoL_02/releases)에서 iOS Xcode ZIP이 포함된 버전을 확인합니다.
+2. Mac에 Xcode를 설치합니다.
+3. 압축을 풀고 `Unity-iPhone.xcodeproj`를 엽니다. 이미 생성된 프로젝트를 이용한다면 Unity를 다시 설치할 필요는 없습니다.
 
-## iPhone에서 직접 실행
+## 본인의 iPhone에서 실행하기
 
-1. Mac에 Xcode를 설치하고, 릴리스의 ZIP을 풀어 `Unity-iPhone.xcodeproj`를 엽니다. 이미 생성된 프로젝트를 쓰는 경우 Unity를 다시 설치할 필요는 없습니다.
-2. **TARGETS → Unity-iPhone → Signing & Capabilities**에서 **Automatically manage signing**을 켜고 본인의 **Team**을 선택합니다. 프로젝트/다른 target에도 Team 오류가 나오면 해당 target의 서명 설정을 확인합니다.
-3. Bundle Identifier `com.jcl.lmulti`가 계정에서 중복되면 본인에게 고유한 값으로 변경합니다.
-4. iPhone을 연결하고 실행 대상으로 선택한 뒤 **Run**을 누릅니다. Xcode/iPhone이 요청하는 개발자 모드·신뢰 설정을 완료합니다.
+1. Xcode의 대상 설정에서 **Signing & Capabilities**를 열고 **Automatically manage signing**을 활성화합니다.
+2. 본인의 Apple 개발 팀을 선택합니다. 서명 식별자가 중복되면 본인에게 고유한 값으로 변경합니다.
+3. iPhone을 연결한 뒤 실행 대상으로 선택하고 **Run**을 누릅니다.
+4. 기기에서 요청하는 개발자 모드와 신뢰 설정을 완료합니다.
 
-무료 **Personal Team**의 본인 기기 테스트와 일반 배포/IPA 내보내기 권한은 동일하지 않습니다. 계정 가입 상태와 선택한 배포 방식에 따라 인증서·프로파일 및 사용 가능한 기능이 달라집니다. [Apple 계정 안내](https://developer.apple.com/help/account/basics/about-your-developer-account).
+무료 개인 개발 팀의 기기 테스트와 일반 배포 권한은 다릅니다. [Apple 개발자 계정 안내](https://developer.apple.com/help/account/basics/about-your-developer-account)를 확인하세요.
 
-## 서명된 IPA 내보내기
+## IPA 내보내기
 
-1. 위 서명 설정을 마치고 시뮬레이터가 아닌 기기용 대상을 선택합니다.
-2. **Product → Archive**를 실행합니다.
-3. Organizer에서 Archive를 선택하고 **Distribute App**을 누릅니다.
-4. 본인 계정에 허용된 배포 방식을 선택하고 인증서·프로파일을 확인한 뒤 **Export**합니다. 내보낸 폴더에서 `.ipa`를 확인합니다. IPA 하나가 모든 iPhone에 설치 가능한 것은 아닙니다.
+본인 계정에서 허용되는 경우 Xcode에서 **Product → Archive**를 선택하고 Organizer의 **Distribute App**에서 지원되는 배포 방식으로 내보냅니다. IPA 파일 하나가 모든 iPhone에 설치되는 것은 아닙니다. [Apple 공식 내보내기 안내](https://help.apple.com/xcode/mac/current/en.lproj/dev23ea8b877.html).
 
-세부 절차: [Apple 공식 IPA 내보내기 안내](https://help.apple.com/xcode/mac/current/en.lproj/dev23ea8b877.html).
+## 주의사항
 
-## 준비물과 실행 권한
-
-- Xcode 프로젝트에는 Unity IL2CPP 생성C++가 포함됩니다. 서명키·배포 프로파일은 동봉하지 않으므로 본인의 Apple 계정으로 서명해야 합니다.
-- ZIP의 스크립트와 Mac 실행 도구17개에 Unix0755 실행 권한을 보존했으며 CRC 검사를 통과했습니다. 압축을 풀 때 실행 권한을 유지하세요.
-- 권한 오류가 나면 오류에 표시된 파일에 `chmod +x "파일 경로"`를 적용합니다. `process_symbols*.sh`, `usymtool*`, IL2CPP/UnityLinker/bee_backend 같은 실행 도구도 대상입니다.
-
-## 개발 소스에서 다시 내보내기
-
-Unity **6000.3.14f1 + iOS Build Support**와 비공개 소스 접근 권한이 필요합니다. `v0.23.3` 소스 태그의 `PhoneLOL-02`를 열어 **PhoneLOL → Export 0.23.3 iOS Xcode project**를 실행합니다. 로컬 출력은 `D:/A_KJ/AI/PhoneLoL_02/PhoneLOL-02/Builds/iOS/PhoneLOL-0.23.3`입니다.
-
-제한된 알려진 자격정보 패턴 검사는 보안 보장이 아닙니다. Mac의 `GADU*` 링크 오류나 다른 Xcode 오류는 실제 Mac 빌드에서 별도 확인해야 합니다.
-
-## 이전 준비물 보존
-
-기존0.23.2/build252 및0.23.1/build251 Xcode와 이전241·그 밖의 기존 릴리스 자산은 삭제·교체하지 않았습니다. 과거 ZIP/실행 권한 검사도 Mac 설치 성공을 뜻하지 않습니다.
-
-Source `2dab969fe66456eca429a32690e2e93b246cdbd6`; release 402978040 / Xcode asset 609687148. APK와 같은 릴리스의 uploaded 크기·digest 일치 확인.
+- 이전 iOS 프로젝트는 최신 Android 버전과 동일한 버전이 아닐 수 있습니다.
+- 개인 서명키, 인증서, 비밀번호, 계정 정보는 게시판이나 스크린샷에 올리지 마세요.
+- 출처가 불분명한 재배포 파일은 이용하지 마세요.
+- 실행 도구의 권한 오류가 발생하면 압축 해제 과정에서 실행 권한이 보존되었는지 확인하세요.
