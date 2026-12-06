@@ -16,13 +16,16 @@ Android는 기존 앱을 삭제하기 전에 필요한 데이터를 백업하세
 
 | 버전 | 구분 | 주요 변경 사항 |
 | --- | --- | --- |
-| [0.27.4](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.4) | 시험판 | 킬 경험치 복원, 채팅 입력 및 관전 전적 표시 개선 |
-| [0.27.3](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.3) | 시험판 | 레벨·경험치, 챔피언·스킨 동기화, 아이템 및 채팅 개선 |
-| [0.27.2](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.2) | 시험판 | AI 대전 모드, 채팅, 초대 및 동기화 개선 |
-| [0.27.1](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.1) | 시험판 | 관전·리플레이·채팅·접속자 표시 개선 |
+| [0.27.6 (302)](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.6-r2) | 최신 정식 | 회전 공격 중 이동, AI 점멸 연계·마스터 이 가속, AI 방 초대·따라가기·상대 편집 개선 |
+| [0.27.6 (301)](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.6) | 정식 | 오리지널 아이템·기력 수치 복원, 공지, 준비 제한 9999초 및 10초 스킨 선택 개선 |
+| [0.27.5](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.5) | 정식 | 스킨 동기화, 존야 2초 무적 처리, AI 추격·점멸·카이팅, 잭스·카타리나 조작 및 관전·종료 개선 |
+| [0.27.4](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.4) | 정식 | 킬 경험치 복원, 채팅 입력 및 관전 전적 표시 개선 |
+| [0.27.3](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.3) | 정식 | 레벨·경험치, 챔피언·스킨 동기화, 아이템 및 채팅 개선 |
+| [0.27.2](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.2) | 정식 | AI 대전 모드, 채팅, 초대 및 동기화 개선 |
+| [0.27.1](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.1) | 정식 | 관전·리플레이·채팅·접속자 표시 개선 |
 | [0.27.0](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.27.0) | 정식 | 공개 대기방 따라가기, 게임 정보, 리플레이, AI·전투 개선 |
 
-시험판은 실제 휴대폰과 온라인 다인 플레이 검증이 완료되지 않았을 수 있습니다. 릴리스의 시험판 표기를 확인하세요.
+정식 릴리스 표기는 배포 구분이며 실기기·온라인 다인 플레이 전체 검증 완료를 뜻하지 않습니다. 최신 0.27.6(302)의 새 멀티플레이 방 기능은 호환 서버 V30이 필요합니다. 릴리스별 검증 범위와 서버 호환 안내를 확인하세요.
 
 ## 의견 및 버그 제보
 
