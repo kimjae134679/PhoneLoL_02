@@ -10,6 +10,14 @@
 
 Android는 기존 앱을 삭제하기 전에 필요한 데이터를 백업하세요. 함께 플레이할 때에는 호환되는 버전을 사용하고 릴리스 안내를 확인하세요.
 
+## 0.29.2 정식 업데이트 · Android 빌드 318
+
+2026년 12월 13일 공개 · [APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.29.2/PhoneLOL-0.29.2.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.29.2)
+
+- 1대1 AI 난이도 선택을 없애고 반응 속도를 기존 기본값으로 통일했습니다.
+- 넥서스가 파괴되면 1초 뒤에 승패가 결정됩니다. 나가기로 경기가 끝날 때는 폭발이 한 번만 천천히 재생됩니다.
+- 1대1 AI가 레벨 차이와 돌진 후 거리를 살펴 진입을 결정합니다. 이즈리얼은 Q 경로에 들어올 미니언을, 다리우스는 E가 발동할 때 상대가 사거리 안에 있을지를 살핍니다.
+
 ## 0.29.0 필수 업데이트 · Android 빌드 316
 
 2026년 12월 12일 공개 · [APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.29.0/PhoneLOL-0.29.0.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.29.0)
