@@ -10,9 +10,16 @@
 
 Android는 기존 앱을 삭제하기 전에 필요한 데이터를 백업하세요. 함께 플레이할 때에는 호환되는 버전을 사용하고 릴리스 안내를 확인하세요.
 
-## 0.29.8 필수 업데이트 · Android 빌드 324
+## 0.29.9 필수 업데이트 · Android 빌드 325
 
-**온라인 접속에는 0.29.8(빌드 324)이 필요합니다.** 기존 앱 위에 APK를 덮어 설치한 뒤 다시 실행해 주세요.
+**온라인 접속에는 0.29.9(빌드 325)가 필요합니다.** 기존 앱 위에 APK를 덮어 설치한 뒤 다시 실행해 주세요.
+
+[APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.29.9/PhoneLOL-0.29.9.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.29.9)
+
+- 리플레이 시작 속도, 경기 채팅과 사운드 옵션을 개선했습니다.
+- 오리지널 3대3의 미드 정체 사례, AI 전투 판단과 정글 순서를 보완하고 URF 주문흡혈을 조정했습니다.
+
+## 이전 버전 0.29.8 · Android 빌드 324
 
 [APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.29.8/PhoneLOL-0.29.8.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.29.8)
 
