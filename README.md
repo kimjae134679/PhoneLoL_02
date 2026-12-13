@@ -10,9 +10,16 @@
 
 Android는 기존 앱을 삭제하기 전에 필요한 데이터를 백업하세요. 함께 플레이할 때에는 호환되는 버전을 사용하고 릴리스 안내를 확인하세요.
 
-## 0.29.7 필수 업데이트 · Android 빌드 323
+## 0.29.8 필수 업데이트 · Android 빌드 324
 
-**온라인 접속에는 0.29.7(빌드 323)이 필요합니다.** 기존 앱을 삭제하지 않고 APK를 덮어 설치한 뒤 다시 실행해 주세요.
+**온라인 접속에는 0.29.8(빌드 324)이 필요합니다.** 기존 앱 위에 APK를 덮어 설치한 뒤 다시 실행해 주세요.
+
+[APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.29.8/PhoneLOL-0.29.8.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.29.8)
+
+- 전투 중 체력·보호막·레벨 표시의 반복 작업과 관전 UI의 임시 배열 생성을 줄였습니다.
+- 배경음·효과음 크기 조절을 추가하고, 로딩 채팅·게임 정보·AI 승패 결과·3분 이하 전적 처리를 수정했습니다.
+
+## 이전 버전 0.29.7 · Android 빌드 323
 
 2026년 12월 13일 공개 · [APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.29.7/PhoneLOL-0.29.7.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.29.7)
 
