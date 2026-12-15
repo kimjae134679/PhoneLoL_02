@@ -10,9 +10,17 @@
 
 Android는 기존 앱을 삭제하기 전에 필요한 데이터를 백업하세요. 함께 플레이할 때에는 호환되는 버전을 사용하고 릴리스 안내를 확인하세요.
 
-## 0.29.9 필수 업데이트 · Android 빌드 325
+## 0.30.6 필수 업데이트 · Android 빌드 332
 
-**온라인 접속에는 0.29.9(빌드 325)가 필요합니다.** 기존 앱 위에 APK를 덮어 설치한 뒤 다시 실행해 주세요.
+**온라인 접속에는 0.30.6(빌드 332)이 필요합니다.** 기존 앱 위에 APK를 덮어 설치한 뒤 다시 실행해 주세요.
+
+[APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.30.6/PhoneLOL-0.30.6.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.30.6)
+
+- 초토화봇의 botkill 안내가 최대 2초 동안 표시되며, 새 채팅이 오면 바로 사라집니다. 안내가 채팅 공간을 차지하지 않습니다.
+- 실제 플레이어가 한 명이라도 참여한 온라인 경기는 3분부터 리플레이를 저장합니다. 전원 AI 경기는 제외합니다.
+- 중단된 경기에서도 3분 이상 기록된 구간을 승패 없이 다시 볼 수 있습니다.
+
+## 이전 버전 0.29.9 · Android 빌드 325
 
 [APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.29.9/PhoneLOL-0.29.9.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.29.9)
 
