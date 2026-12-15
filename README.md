@@ -10,9 +10,17 @@
 
 Android는 기존 앱을 삭제하기 전에 필요한 데이터를 백업하세요. 함께 플레이할 때에는 호환되는 버전을 사용하고 릴리스 안내를 확인하세요.
 
-## 0.30.6 필수 업데이트 · Android 빌드 332
+## 0.30.7 필수 업데이트 · Android 빌드 333
 
-**온라인 접속에는 0.30.6(빌드 332)이 필요합니다.** 기존 앱 위에 APK를 덮어 설치한 뒤 다시 실행해 주세요.
+**온라인 접속에는 0.30.7(빌드 333)이 필요합니다.** 기존 앱 위에 APK를 덮어 설치한 뒤 다시 실행해 주세요.
+
+[APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.30.7/PhoneLOL-0.30.7.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.30.7)
+
+- 초토화봇의 botkill 안내가 조작을 시작할 때 일반 채팅에 한 번 표시됩니다. 시간이 지나면 다른 채팅처럼 흐려지고, 새 메시지가 오면 위로 밀립니다.
+- 채팅이 한두 줄일 때도 입력창 바로 위부터 표시됩니다.
+- AI가 포탑 앞에서 아군 미니언, 적의 반격 가능성, 빠져나갈 거리를 살펴 견제합니다. 포탑을 지키는 쪽도 상황에 따라 맞견제하거나 미니언을 정리합니다.
+
+## 이전 버전 0.30.6 · Android 빌드 332
 
 [APK 다운로드](https://github.com/kimjae134679/PhoneLoL_02/releases/download/v0.30.6/PhoneLOL-0.30.6.apk) · [상세 패치노트](https://github.com/kimjae134679/PhoneLoL_02/releases/tag/v0.30.6)
 
