@@ -1,0 +1,13 @@
+{
+  "baseAlert": 0.15,
+  "confirm": 0.72,
+  "hold": 3.1,
+  "panFar": 0.72,
+  "panNear": 0.56,
+  "panRate": 32.0,
+  "urgent": 0.36,
+  "zoomDelay": 0.75,
+  "zoomIn": 1.35,
+  "zoomOut": 1.05,
+  "zoomRate": 0.32
+}
